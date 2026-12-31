@@ -228,35 +228,51 @@
   "logos": [
     {
       "name": "BSES",
-      "src": "/logos/bses.png"
+      "src": "/logos/bses.webp",
+      "w": 420,
+      "h": 114
     },
     {
       "name": "L&T Construction",
-      "src": "/logos/larsen-toubro.png"
+      "src": "/logos/larsen-toubro.webp",
+      "w": 200,
+      "h": 200
     },
     {
       "name": "Vidyamandir Classes",
-      "src": "/logos/vidyamandir.png"
+      "src": "/logos/vidyamandir.webp",
+      "w": 360,
+      "h": 98
     },
     {
       "name": "Physics Wallah",
-      "src": "/logos/physics-wallah.png"
+      "src": "/logos/physics-wallah.webp",
+      "w": 220,
+      "h": 234
     },
     {
       "name": "Unacademy",
-      "src": "/logos/unacademy.svg"
+      "src": "/logos/unacademy.svg",
+      "w": 161,
+      "h": 24
     },
     {
       "name": "JEE1 (XAM1)",
-      "src": "/logos/jee1-xam1.png"
+      "src": "/logos/jee1-xam1.webp",
+      "w": 300,
+      "h": 140
     },
     {
       "name": "Edu Teria",
-      "src": "/logos/edu-teria.png"
+      "src": "/logos/edu-teria.webp",
+      "w": 220,
+      "h": 257
     },
     {
       "name": "Trade With Market",
-      "src": "/logos/trade-with-market.png"
+      "src": "/logos/trade-with-market.webp",
+      "w": 320,
+      "h": 100
     }
   ],
   "also": [
