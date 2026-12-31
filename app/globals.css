@@ -189,6 +189,16 @@ section ol li h3{margin:0 0 6px}
 dialog.viewer:not([open]){display:none}
 dialog.viewer[open]{display:block;text-align:left;min-height:0}
 .viewer .bar button{min-height:0}
+.viewer{overscroll-behavior:contain}
+.viewer .bar{left:0;flex-wrap:wrap}
+.viewer .zoom{display:none}
+html:has(.viewer[open]){overflow:hidden}
+@media (max-width:800px){
+  .viewer{width:96vw}
+  .viewer .zoom{display:inline-block}
+  .viewer img{cursor:zoom-in}
+  .viewer img.zoomed{width:1000px;max-width:none;cursor:zoom-out}
+}
 
 /* About */
 #about>div{display:grid;grid-template-columns:1.15fr 1fr;gap:0 48px;align-items:center}
@@ -237,7 +247,7 @@ footer h2{color:#fff;margin-bottom:8px}
   .ieee[data-m=in],.also .logo[data-m=in]{animation:pop .55s var(--d,0ms) backwards}
   .dispatch[data-m=in] svg{transform-origin:bottom;animation:bars .9s .1s cubic-bezier(.2,.8,.2,1) backwards}
   .cta>*,.logo,.ieee img,.work>div,.contacts a{transition:translate .2s,border-color .2s}
-  .cta>:hover,.also .logo:hover,.ieee img:hover,.contacts a:hover{translate:0 -4px}
+  .cta>:not(dialog):hover,.also .logo:hover,.ieee img:hover,.contacts a:hover{translate:0 -4px}
   .work>div:hover{border-top-color:var(--lime)}
 }
 

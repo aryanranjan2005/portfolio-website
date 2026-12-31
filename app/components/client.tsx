@@ -30,6 +30,7 @@ const istDateFmt = new Intl.DateTimeFormat("en-IN", {
 export function ViewResume({ className, children }: { className?: string; children?: ReactNode }) {
   const box = useRef<HTMLDialogElement>(null);
   const [opened, setOpened] = useState(false);
+  const [zoomed, setZoomed] = useState(false);
 
   const openModal = () => {
     setOpened(true);
@@ -45,11 +46,15 @@ export function ViewResume({ className, children }: { className?: string; childr
         ref={box}
         className="viewer"
         aria-label="Resume"
+        onClose={() => setZoomed(false)}
         onClick={(e) => {
           if (e.target === box.current) box.current.close();
         }}
       >
         <div className="bar">
+          <button type="button" className="zoom" onClick={() => setZoomed((z) => !z)}>
+            {zoomed ? <T en="Zoom Out" hi="छोटा करें" /> : <T en="Zoom In" hi="बड़ा करें" />}
+          </button>
           <a className="savecv" href="/Aryan_Ranjan_Resume.pdf?v=2" download>
             <T en="Save Resume" hi="रिज़्यूमे सेव करें" />
           </a>
@@ -64,6 +69,8 @@ export function ViewResume({ className, children }: { className?: string; childr
             height={1754}
             decoding="async"
             alt="Resume of Aryan Ranjan"
+            className={zoomed ? "zoomed" : undefined}
+            onClick={() => setZoomed((z) => !z)}
           />
         )}
       </dialog>
