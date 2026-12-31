@@ -14,7 +14,7 @@ const logo = (name: string) => content.logos.find((l) => l.name === name)!;
 const rest = content.logos.map((l) => l.name).filter((n) => n !== "BSES" && n !== "L&T Construction");
 const reel = ["BSES", ...rest.slice(0, 3), "L&T Construction", ...rest.slice(3)];
 
-function List({ items, className }: { items: { title: Text; body: Text }[]; className: string }) {
+function List({ items, className }: { items: { title: Text; body: Text; highlight?: Text }[]; className: string }) {
   return (
     <dl className={className}>
       {items.map((c) => (
@@ -46,7 +46,10 @@ function List({ items, className }: { items: { title: Text; body: Text }[]; clas
               </span>
             )}
           </dt>
-          <dd><T {...c.body} /></dd>
+          <dd>
+            {c.highlight && <strong className="highlight"><T {...c.highlight} /></strong>}
+            <T {...c.body} />
+          </dd>
         </div>
       ))}
     </dl>

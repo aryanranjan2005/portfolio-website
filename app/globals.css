@@ -162,6 +162,7 @@ section h3+.rows,section h3+.also{margin-top:12px}
 .work>div.glass{padding:24px;border:1px solid var(--edge)}
 .rows{display:grid;gap:12px;margin-top:8px}
 .rows>div.glass{display:grid;grid-template-columns:260px 1fr;gap:24px;padding:18px 22px;border:1px solid var(--edge)}
+.highlight{display:block;margin-bottom:8px;padding:8px 12px;border-left:4px solid var(--amber);border-radius:6px;background:rgba(245,158,11,.14);color:var(--ink);font-weight:650}
 
 /* Experience */
 section ol{display:grid;gap:14px;margin-bottom:40px}

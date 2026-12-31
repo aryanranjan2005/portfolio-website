@@ -6,8 +6,8 @@
         "hi": "पोर्टफोलियो प्रबंधन"
       },
       "body": {
-        "en": "Balancing long, medium and short-term power across thermal, gas, hydro, solar, wind and other sources, with cost and reliability in view.",
-        "hi": "लागत और विश्वसनीयता को ध्यान में रखते हुए थर्मल, गैस, जल, सौर, पवन व अन्य स्रोतों से दीर्घ, मध्यम और अल्पकालिक बिजली का संतुलन।"
+        "en": "Short-term power management across thermal, gas, hydro, solar, wind and other sources, with cost and reliability in view.",
+        "hi": "लागत और विश्वसनीयता को ध्यान में रखते हुए थर्मल, गैस, जल, सौर, पवन व अन्य स्रोतों से अल्पकालिक बिजली प्रबंधन।"
       }
     },
     {
@@ -100,8 +100,12 @@
         "hi": "उपलब्धियाँ"
       },
       "body": {
-        "en": "1st in Impulse’24 among 300+. 1st in Robotics Maze Solving, 2023. Twice a distinguished guest of the Governor of Bihar at Raj Bhawan.",
-        "hi": "300+ प्रतिभागियों में Impulse’24 में प्रथम। रोबोटिक्स मेज़ सॉल्विंग 2023 में प्रथम। राजभवन में बिहार के राज्यपाल के विशिष्ट अतिथि के रूप में दो बार।"
+        "en": "1st in Impulse’24 among 300+. 1st in Robotics Maze Solving, 2023.",
+        "hi": "300+ प्रतिभागियों में Impulse’24 में प्रथम। रोबोटिक्स मेज़ सॉल्विंग 2023 में प्रथम।"
+      },
+      "highlight": {
+        "en": "Twice a distinguished guest of the Governor of Bihar at Raj Bhawan.",
+        "hi": "राजभवन में बिहार के राज्यपाल के विशिष्ट अतिथि के रूप में दो बार।"
       }
     },
     {
@@ -160,8 +164,23 @@
         "hi": "GET, पावर मैनेजमेंट ग्रुप, BSES दिल्ली"
       },
       "body": {
-        "en": "Process automation of power management workflows; learning day-ahead and intraday forecasting and scheduling for solar, wind and BESS; real-time dispatch, DSM, exchange trading (IEX, PXIL, HPX) and settlement.",
-        "hi": "पावर मैनेजमेंट वर्कफ़्लो का ऑटोमेशन; सोलर, विंड और BESS के लिए डे-अहेड व इंट्राडे पूर्वानुमान और शेड्यूलिंग सीखना; रियल-टाइम डिस्पैच, DSM, एक्सचेंज ट्रेडिंग (IEX, PXIL, HPX) और सेटलमेंट।"
+        "en": "Process automation of power management workflows; learning day-ahead and intraday forecasting, DSM, exchange trading (IEX, PXIL, HPX) and settlement.",
+        "hi": "पावर मैनेजमेंट वर्कफ़्लो का ऑटोमेशन; डे-अहेड व इंट्राडे पूर्वानुमान सीखना; DSM, एक्सचेंज ट्रेडिंग (IEX, PXIL, HPX) और सेटलमेंट।"
+      }
+    },
+    {
+      "org": "Edu Teria",
+      "when": {
+        "en": "Nov 2025 – Mar 2026",
+        "hi": "नवंबर 2025 – मार्च 2026"
+      },
+      "title": {
+        "en": "CEO Office Intern, Edu Teria",
+        "hi": "CEO ऑफिस इंटर्न, Edu Teria"
+      },
+      "body": {
+        "en": "Patna. Modernised IT infrastructure, led the website migration, built a student management ERP and ran Tier-1 hiring.",
+        "hi": "पटना। IT इन्फ्रास्ट्रक्चर का आधुनिकीकरण, वेबसाइट माइग्रेशन, स्टूडेंट मैनेजमेंट ERP और Tier-1 भर्ती।"
       }
     },
     {
@@ -192,21 +211,6 @@
       "body": {
         "en": "Patna. Completed the Master Trader Program; raised content engagement by 30% and local enquiries by 25%.",
         "hi": "पटना। मास्टर ट्रेडर प्रोग्राम पूरा किया; कंटेंट एंगेजमेंट 30% और स्थानीय पूछताछ 25% बढ़ाई।"
-      }
-    },
-    {
-      "org": "Edu Teria",
-      "when": {
-        "en": "Nov 2024 – Mar 2025",
-        "hi": "नवंबर 2024 – मार्च 2025"
-      },
-      "title": {
-        "en": "CEO Office Intern, Edu Teria",
-        "hi": "CEO ऑफिस इंटर्न, Edu Teria"
-      },
-      "body": {
-        "en": "Patna. Modernised IT infrastructure, led the website migration, built a student management ERP and ran Tier-1 hiring.",
-        "hi": "पटना। IT इन्फ्रास्ट्रक्चर का आधुनिकीकरण, वेबसाइट माइग्रेशन, स्टूडेंट मैनेजमेंट ERP और Tier-1 भर्ती।"
       }
     },
     {
