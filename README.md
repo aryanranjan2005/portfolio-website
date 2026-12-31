@@ -16,5 +16,5 @@ verification tags from the current project if needed.
 - Text, roles and logos list: `app/content.json` (headings and intro are in `app/page.tsx`)
 - Styles: `app/globals.css`
 - Logos used on the site: `public/logos/` (WebP + SVG); originals as supplied: `logos-original/`
-- Resume: `public/Aryan_Ranjan_Resume.pdf` (download) and `public/resume-page-1.webp` (preview & print). Replace both.
+- Resume: `public/Aryan_Ranjan_Resume.pdf` (download) and `public/resume-page-1-v2.webp` (preview & print). Replace both.
 - `standalone/portfolio.html` is a single-file offline copy that opens without a server.

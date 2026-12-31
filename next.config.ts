@@ -24,7 +24,7 @@ const config: NextConfig = {
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
       {
-        source: "/:file(photo\.webp|convocation\.webp|resume-page-1\.webp|Aryan_Ranjan_Resume\.pdf)",
+        source: "/:file(photo\.webp|convocation\.webp|resume-page-1-v2\.webp|Aryan_Ranjan_Resume\.pdf)",
         headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=2592000" }],
       },
     ];

@@ -197,7 +197,7 @@ export default function Home() {
             <div className="resume glass">
               <ViewResume className="thumb">
                 <Image
-                  src="/resume-page-1.webp"
+                  src="/resume-page-1-v2.webp"
                   alt="Open Resume"
                   width={1241}
                   height={1754}

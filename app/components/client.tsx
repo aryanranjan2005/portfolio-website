@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { T } from "./lang";
 
-const RESUME_IMG = "/resume-page-1.webp";
+const RESUME_IMG = "/resume-page-1-v2.webp";
 const PRINT_EVENT = "ar-print-resume";
 
 const istTimeFmt = new Intl.DateTimeFormat("en-GB", {
@@ -50,7 +50,7 @@ export function ViewResume({ className, children }: { className?: string; childr
         }}
       >
         <div className="bar">
-          <a className="savecv" href="/Aryan_Ranjan_Resume.pdf" download>
+          <a className="savecv" href="/Aryan_Ranjan_Resume.pdf?v=2" download>
             <T en="Save Resume" hi="रिज़्यूमे सेव करें" />
           </a>
           <button type="button" onClick={() => box.current?.close()}>
@@ -79,7 +79,7 @@ export function ResumeButtons() {
   return (
     <>
       <ViewResume />
-      <a className="savecv" href="/Aryan_Ranjan_Resume.pdf" download>
+      <a className="savecv" href="/Aryan_Ranjan_Resume.pdf?v=2" download>
         <T en="Save Resume" hi="रिज़्यूमे सेव करें" />
       </a>
       <button type="button" className="printcv" onClick={handlePrint}>
