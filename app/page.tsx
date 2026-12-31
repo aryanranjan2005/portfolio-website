@@ -10,9 +10,9 @@ import { LangProvider, T, type Text } from "./components/lang";
 
 const logo = (name: string) => content.logos.find((l) => l.name === name)!;
 
-// BSES and L&T sit four tiles apart, so the moving window shows one of them at a time.
-const rest = content.logos.map((l) => l.name).filter((n) => n !== "BSES" && n !== "L&T Construction");
-const reel = ["BSES", ...rest.slice(0, 3), "L&T Construction", ...rest.slice(3)];
+// BSES and L&T stay fixed in the "Worked with" box; the other logos scroll below them.
+const pinned = ["BSES", "L&T Construction"];
+const reel = content.logos.map((l) => l.name).filter((n) => !pinned.includes(n));
 
 function List({ items, className }: { items: { title: Text; body: Text; highlight?: Text }[]; className: string }) {
   return (
@@ -122,6 +122,16 @@ export default function Home() {
             <Art svg={hero} className="view" />
             <a className="worked glass" href="#experience">
               <span><T en="Worked with" hi="इनके साथ काम किया" /></span>
+              <span className="pinned">
+                {pinned.map((name) => {
+                  const item = logo(name);
+                  return (
+                    <span key={name} className="logo">
+                      <img src={item.src} width={item.w} height={item.h} decoding="async" alt={name} />
+                    </span>
+                  );
+                })}
+              </span>
               <span className="reel">
                 <span className="marks">
                   {[...reel, ...reel].map((name, n) => {
