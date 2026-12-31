@@ -1,0 +1,267 @@
+{
+  "work": [
+    {
+      "title": {
+        "en": "Portfolio management",
+        "hi": "पोर्टफोलियो प्रबंधन"
+      },
+      "body": {
+        "en": "Balancing long, medium and short-term power across thermal, gas, hydro, solar, wind and other sources, with cost and reliability in view.",
+        "hi": "लागत और विश्वसनीयता को ध्यान में रखते हुए थर्मल, गैस, जल, सौर, पवन व अन्य स्रोतों से दीर्घ, मध्यम और अल्पकालिक बिजली का संतुलन।"
+      }
+    },
+    {
+      "title": {
+        "en": "Demand forecasting",
+        "hi": "मांग पूर्वानुमान"
+      },
+      "body": {
+        "en": "Day-ahead and intraday forecasts in 15-minute blocks, accounting for weather and load swings.",
+        "hi": "मौसम और लोड के उतार-चढ़ाव को ध्यान में रखते हुए 15 मिनट के ब्लॉक में डे-अहेड और इंट्राडे पूर्वानुमान।"
+      }
+    },
+    {
+      "title": {
+        "en": "Scheduling and real time",
+        "hi": "शेड्यूलिंग और रियल टाइम"
+      },
+      "body": {
+        "en": "Merit order dispatch, schedule revisions and deviation control.",
+        "hi": "मेरिट ऑर्डर डिस्पैच, शेड्यूल संशोधन और डेविएशन नियंत्रण।"
+      }
+    },
+    {
+      "title": {
+        "en": "Markets and settlement",
+        "hi": "बाज़ार और सेटलमेंट"
+      },
+      "body": {
+        "en": "Power exchange bidding (IEX, PXIL, HPX), power banking and settlement reconciliation.",
+        "hi": "पावर एक्सचेंज बिडिंग (IEX, PXIL, HPX), पावर बैंकिंग और सेटलमेंट मिलान।"
+      }
+    }
+  ],
+  "acts": [
+    {
+      "title": {
+        "en": "Electricity Act, 2003",
+        "hi": "Electricity Act, 2003"
+      },
+      "body": {
+        "en": "The legal framework for generation, transmission, distribution and trading.",
+        "hi": "उत्पादन, पारेषण, वितरण और व्यापार का कानूनी ढाँचा।"
+      }
+    },
+    {
+      "title": {
+        "en": "Open Access Regulations",
+        "hi": "ओपन एक्सेस विनियम"
+      },
+      "body": {
+        "en": "Rules for non-discriminatory use of transmission and distribution networks.",
+        "hi": "पारेषण और वितरण नेटवर्क के भेदभाव-रहित उपयोग के नियम।"
+      }
+    },
+    {
+      "title": {
+        "en": "Grid Code",
+        "hi": "ग्रिड कोड"
+      },
+      "body": {
+        "en": "IEGC and Delhi Grid Code: scheduling, grid discipline and operating timelines.",
+        "hi": "IEGC और दिल्ली ग्रिड कोड: शेड्यूलिंग, ग्रिड अनुशासन और संचालन समय-सीमा।"
+      }
+    }
+  ],
+  "about": [
+    {
+      "title": {
+        "en": "Education",
+        "hi": "शिक्षा"
+      },
+      "body": {
+        "en": "B.Tech in Electrical Engineering, NIT Patna, 2022–2026. Senior Secondary, Shivam Convent, Patna, 2022.",
+        "hi": "बी.टेक इलेक्ट्रिकल इंजीनियरिंग, एनआईटी पटना, 2022–2026। सीनियर सेकेंडरी, शिवम कॉन्वेंट, पटना, 2022।"
+      }
+    },
+    {
+      "title": {
+        "en": "Leadership",
+        "hi": "नेतृत्व"
+      },
+      "body": {
+        "en": "Chairperson, IEEE SB and PES (hosted ICEFEET-2024). President, Coding Blocks NIT Patna. Secretary (Blockchain), IEEE CS. Lead Coordinator, Hack-O-Fest 2024. Management Head, NSS.",
+        "hi": "अध्यक्ष, IEEE SB एवं PES (ICEFEET-2024 की मेज़बानी)। अध्यक्ष, Coding Blocks NIT पटना। सचिव (ब्लॉकचेन), IEEE CS। लीड कोऑर्डिनेटर, Hack-O-Fest 2024। मैनेजमेंट हेड, NSS।"
+      }
+    },
+    {
+      "title": {
+        "en": "Achievements",
+        "hi": "उपलब्धियाँ"
+      },
+      "body": {
+        "en": "1st in Impulse’24 among 300+. 1st in Robotics Maze Solving, 2023. Twice a distinguished guest of the Governor of Bihar at Raj Bhawan.",
+        "hi": "300+ प्रतिभागियों में Impulse’24 में प्रथम। रोबोटिक्स मेज़ सॉल्विंग 2023 में प्रथम। राजभवन में बिहार के राज्यपाल के विशिष्ट अतिथि के रूप में दो बार।"
+      }
+    },
+    {
+      "title": {
+        "en": "Skills",
+        "hi": "कौशल"
+      },
+      "body": {
+        "en": "Demand forecasting, power scheduling, DSM, power trading, Open Access, IEGC 2023. Python, SQL, JavaScript, HTML, CSS, C, MATLAB, MySQL, Git, Excel, Figma, Canva and AI tools.",
+        "hi": "मांग पूर्वानुमान, पावर शेड्यूलिंग, DSM, पावर ट्रेडिंग, ओपन एक्सेस, IEGC 2023। Python, SQL, JavaScript, HTML, CSS, C, MATLAB, MySQL, Git, Excel, Figma, Canva और AI टूल्स।"
+      }
+    },
+    {
+      "title": {
+        "en": "Interests",
+        "hi": "रुचियाँ"
+      },
+      "body": {
+        "en": "Power markets, market analysis, automobile technologies and startups.",
+        "hi": "पावर मार्केट, मार्केट विश्लेषण, ऑटोमोबाइल तकनीक और स्टार्टअप।"
+      }
+    }
+  ],
+  "results": [
+    {
+      "value": "40%",
+      "label": {
+        "en": "cost reduction from a CPL model at XAM1",
+        "hi": "XAM1 में CPL मॉडल से लागत में कमी"
+      }
+    },
+    {
+      "value": "50+",
+      "label": {
+        "en": "people hired and led",
+        "hi": "लोगों की भर्ती और नेतृत्व"
+      }
+    },
+    {
+      "value": "30%",
+      "label": {
+        "en": "higher content engagement at Trade With Market",
+        "hi": "Trade With Market में अधिक कंटेंट एंगेजमेंट"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "org": "BSES",
+      "when": {
+        "en": "Sep 2026 – Present",
+        "hi": "सितंबर 2026 – वर्तमान"
+      },
+      "title": {
+        "en": "GET, Power Management Group, BSES Delhi",
+        "hi": "GET, पावर मैनेजमेंट ग्रुप, BSES दिल्ली"
+      },
+      "body": {
+        "en": "Process automation of power management workflows; learning day-ahead and intraday forecasting and scheduling for solar, wind and BESS; real-time dispatch, DSM, exchange trading (IEX, PXIL, HPX) and settlement.",
+        "hi": "पावर मैनेजमेंट वर्कफ़्लो का ऑटोमेशन; सोलर, विंड और BESS के लिए डे-अहेड व इंट्राडे पूर्वानुमान और शेड्यूलिंग सीखना; रियल-टाइम डिस्पैच, DSM, एक्सचेंज ट्रेडिंग (IEX, PXIL, HPX) और सेटलमेंट।"
+      }
+    },
+    {
+      "org": "L&T Construction",
+      "when": {
+        "en": "May – Jul 2025",
+        "hi": "मई – जुलाई 2025"
+      },
+      "title": {
+        "en": "Trainee Engineer Intern, Larsen & Toubro",
+        "hi": "ट्रेनी इंजीनियर इंटर्न, Larsen & Toubro"
+      },
+      "body": {
+        "en": "Chennai. Safety and quality inspections; coordination with Safety, HR & IR, E&M, PMRCL and DMRC; studied TBMs and casting yard workflows.",
+        "hi": "चेन्नई। सुरक्षा व गुणवत्ता निरीक्षण; Safety, HR & IR, E&M, PMRCL और DMRC के साथ समन्वय; TBM और कास्टिंग यार्ड का अध्ययन।"
+      }
+    },
+    {
+      "org": "Trade With Market",
+      "when": {
+        "en": "Apr – May 2025",
+        "hi": "अप्रैल – मई 2025"
+      },
+      "title": {
+        "en": "Marketing Intern, Trade With Market",
+        "hi": "मार्केटिंग इंटर्न, Trade With Market"
+      },
+      "body": {
+        "en": "Patna. Completed the Master Trader Program; raised content engagement by 30% and local enquiries by 25%.",
+        "hi": "पटना। मास्टर ट्रेडर प्रोग्राम पूरा किया; कंटेंट एंगेजमेंट 30% और स्थानीय पूछताछ 25% बढ़ाई।"
+      }
+    },
+    {
+      "org": "Edu Teria",
+      "when": {
+        "en": "Nov 2024 – Mar 2025",
+        "hi": "नवंबर 2024 – मार्च 2025"
+      },
+      "title": {
+        "en": "CEO Office Intern, Edu Teria",
+        "hi": "CEO ऑफिस इंटर्न, Edu Teria"
+      },
+      "body": {
+        "en": "Patna. Modernised IT infrastructure, led the website migration, built a student management ERP and ran Tier-1 hiring.",
+        "hi": "पटना। IT इन्फ्रास्ट्रक्चर का आधुनिकीकरण, वेबसाइट माइग्रेशन, स्टूडेंट मैनेजमेंट ERP और Tier-1 भर्ती।"
+      }
+    },
+    {
+      "org": "JEE1 (XAM1)",
+      "when": {
+        "en": "2023 – 2024",
+        "hi": "2023 – 2024"
+      },
+      "title": {
+        "en": "Founders Office Intern, XAM1",
+        "hi": "फाउंडर्स ऑफिस इंटर्न, XAM1"
+      },
+      "body": {
+        "en": "Bangalore. Ran JEE operations; a CPL model cut costs by 40% and forecasting cut overhead by 20%; hired and led 50+ people.",
+        "hi": "बेंगलुरु। JEE ऑपरेशंस; CPL मॉडल से लागत 40% और पूर्वानुमान से ओवरहेड 20% घटाया; 50+ लोगों की भर्ती और नेतृत्व।"
+      }
+    }
+  ],
+  "logos": [
+    {
+      "name": "BSES",
+      "src": "/logos/bses.png"
+    },
+    {
+      "name": "L&T Construction",
+      "src": "/logos/larsen-toubro.png"
+    },
+    {
+      "name": "Vidyamandir Classes",
+      "src": "/logos/vidyamandir.png"
+    },
+    {
+      "name": "Physics Wallah",
+      "src": "/logos/physics-wallah.png"
+    },
+    {
+      "name": "Unacademy",
+      "src": "/logos/unacademy.svg"
+    },
+    {
+      "name": "JEE1 (XAM1)",
+      "src": "/logos/jee1-xam1.png"
+    },
+    {
+      "name": "Edu Teria",
+      "src": "/logos/edu-teria.png"
+    },
+    {
+      "name": "Trade With Market",
+      "src": "/logos/trade-with-market.png"
+    }
+  ],
+  "also": [
+    "Vidyamandir Classes",
+    "Physics Wallah",
+    "Unacademy"
+  ]
+}
