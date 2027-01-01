@@ -267,7 +267,7 @@ export default function Home() {
               hi="पावर मार्केट, वितरण एनालिटिक्स और नवीकरणीय एकीकरण पर बात करने के लिए स्वागत है।"
             />
           </p>
-          <a className="mail" href="mailto:ar@aryanranjan.com">ar@aryanranjan.com</a>
+          <a className="mail" href="mailto:connect@aryanranjan.com">connect@aryanranjan.com</a>
           <div className="contacts">
             <a href="https://wa.me/918796235171" target="_blank" rel="noopener"><span>WhatsApp</span><b>+91 87962 35171</b></a>
             <a href="tel:+918796235171"><span>Phone</span><b>+91 87962 35171</b></a>
