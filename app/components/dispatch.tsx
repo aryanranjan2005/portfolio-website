@@ -109,7 +109,7 @@ export function Dispatch() {
           </li>
         ))}
       </ul>
-      <p className="note"><T en="Illustrative figures, not BYPL or grid data." hi="ये केवल उदाहरण के आँकड़े हैं, BYPL या ग्रिड का डेटा नहीं।" /></p>
+      <p className="note"><T en="Illustrative" hi="सांकेतिक" /></p>
     </figure>
   );
 }
