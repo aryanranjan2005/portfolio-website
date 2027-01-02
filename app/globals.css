@@ -148,6 +148,7 @@ output small{display:block;font-size:1rem;font-weight:400;color:var(--soft)}
 input[type=range]{width:100%;margin-block:12px;accent-color:var(--accent);height:28px}
 .dispatch ul{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
 .dispatch li{font-size:1rem}
+.dispatch .note{margin-top:16px;font-size:.875rem}
 .dispatch li i{display:inline-block;width:10px;height:10px;margin-right:6px}
 .dispatch li b{display:block;font-size:1.6rem;font-variant-numeric:tabular-nums}
 
